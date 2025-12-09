@@ -8,6 +8,8 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Facebook, Instagram, Linkedin } from "lucide-react";
+import tajHeadshot from "@/assets/TO_headshot.jpg";
+import henryHeadshot from "@/assets/HD_Headshot.jpg";
 
 interface TeamProps {
   imageUrl: string;
@@ -23,74 +25,30 @@ interface SociaNetworkslProps {
 
 const teamList: TeamProps[] = [
   {
-    imageUrl: "https://i.pravatar.cc/150?img=35",
-    name: "Emma Smith",
-    position: "Product Manager",
+    imageUrl: tajHeadshot,
+    name: "Taj O'malley",
+    position: "Co-Founder",
     socialNetworks: [
       {
         name: "Linkedin",
         url: "https://www.linkedin.com/in/leopoldo-miranda/",
       },
-      {
-        name: "Facebook",
-        url: "https://www.facebook.com/",
-      },
-      {
-        name: "Instagram",
-        url: "https://www.instagram.com/",
-      },
+    
     ],
   },
   {
-    imageUrl: "https://i.pravatar.cc/150?img=60",
-    name: "John Doe",
-    position: "Tech Lead",
+    imageUrl: henryHeadshot,
+    name: "Henry Dicks",
+    position: "Co-Founder",
     socialNetworks: [
       {
         name: "Linkedin",
-        url: "https://www.linkedin.com/in/leopoldo-miranda/",
-      },
-      {
-        name: "Facebook",
-        url: "https://www.facebook.com/",
-      },
-      {
-        name: "Instagram",
-        url: "https://www.instagram.com/",
-      },
-    ],
-  },
-  {
-    imageUrl: "https://i.pravatar.cc/150?img=36",
-    name: "Ashley Ross",
-    position: "Frontend Developer",
-    socialNetworks: [
-      {
-        name: "Linkedin",
-        url: "https://www.linkedin.com/in/leopoldo-miranda/",
+        url: "https://www.linkedin.com/in/henry-dicks/",
       },
 
-      {
-        name: "Instagram",
-        url: "https://www.instagram.com/",
-      },
     ],
   },
-  {
-    imageUrl: "https://i.pravatar.cc/150?img=17",
-    name: "Bruce Rogers",
-    position: "Backend Developer",
-    socialNetworks: [
-      {
-        name: "Linkedin",
-        url: "https://www.linkedin.com/in/leopoldo-miranda/",
-      },
-      {
-        name: "Facebook",
-        url: "https://www.facebook.com/",
-      },
-    ],
-  },
+
 ];
 
 export const Team = () => {
@@ -110,41 +68,54 @@ export const Team = () => {
   return (
     <section
       id="team"
-      className="container py-24 sm:py-32"
+      className="bg-[#1e1e1e] border-b border-[#3e3e3e] container py-24 sm:py-32"
     >
-      <h2 className="text-3xl md:text-4xl font-bold">
-        <span className="bg-gradient-to-b from-primary/60 to-primary text-transparent bg-clip-text">
-          Our Dedicated{" "}
-        </span>
-        Crew
+      <h2 className="text-3xl md:text-4xl font-bold text-center font-mono text-[#d4d4d4]">
+        <span className="text-[#569cd6]">const</span>{" "}
+        <span className="text-[#4ec9b0]">team</span>{" "}
+        <span className="text-[#d4d4d4]">=</span>{" "}
+        <span className="text-[#ce9178]">"Our Team"</span>
+        <span className="text-[#d4d4d4]">;</span>
       </h2>
 
-      <p className="mt-4 mb-10 text-xl text-muted-foreground">
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veritatis
-        dolor pariatur sit!
+      <p className="mt-4 mb-10 text-xl text-[#858585] text-center font-mono">
+        <span className="text-[#6a9955]">//</span>{" "}
+        <span className="text-[#858585]">Dedicated to teaching you how to build!</span>
       </p>
-
-      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 gap-y-10">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 gap-y-10 mx-auto max-w-4xl">
         {teamList.map(
           ({ imageUrl, name, position, socialNetworks }: TeamProps) => (
             <Card
               key={name}
-              className="bg-muted/50 relative mt-8 flex flex-col justify-center items-center"
+              className="bg-[#252526] border-[#3e3e3e] relative mt-8 flex flex-col justify-center items-center"
             >
               <CardHeader className="mt-8 flex justify-center items-center pb-2">
                 <img
                   src={imageUrl}
                   alt={`${name} ${position}`}
-                  className="absolute -top-12 rounded-full w-24 h-24 aspect-square object-cover"
+                  className="absolute -top-12 rounded-full w-24 h-24 aspect-square object-cover border-2 border-[#3e3e3e]"
                 />
-                <CardTitle className="text-center">{name}</CardTitle>
-                <CardDescription className="text-primary">
-                  {position}
+                <CardTitle className="text-center text-[#d4d4d4] font-mono">
+                  <span className="text-[#569cd6]">const</span>{" "}
+                  <span className="text-[#4ec9b0]">member</span>{" "}
+                  <span className="text-[#d4d4d4]">=</span>{" "}
+                  <span className="text-[#ce9178]">"{name}"</span>
+                  <span className="text-[#d4d4d4]">;</span>
+                </CardTitle>
+                <CardDescription className="text-[#4ec9b0] font-mono">
+                  <span className="text-[#569cd6]">const</span>{" "}
+                  <span className="text-[#4ec9b0]">role</span>{" "}
+                  <span className="text-[#d4d4d4]">=</span>{" "}
+                  <span className="text-[#ce9178]">"{position}"</span>
+                  <span className="text-[#d4d4d4]">;</span>
                 </CardDescription>
               </CardHeader>
 
-              <CardContent className="text-center pb-2">
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+              <CardContent className="text-center pb-2 text-[#858585] font-mono">
+                <p>
+                  <span className="text-[#6a9955]">//</span>{" "}
+                  <span className="text-[#858585]">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</span>
+                </p>
               </CardContent>
 
               <CardFooter>
@@ -154,10 +125,10 @@ export const Team = () => {
                       rel="noreferrer noopener"
                       href={url}
                       target="_blank"
-                      className={buttonVariants({
+                      className={`${buttonVariants({
                         variant: "ghost",
                         size: "sm",
-                      })}
+                      })} text-[#858585] hover:text-[#d4d4d4] hover:bg-[#2d2d2d]`}
                     >
                       <span className="sr-only">{name} icon</span>
                       {socialIcon(name)}
@@ -168,6 +139,12 @@ export const Team = () => {
             </Card>
           )
         )}
+      </div>
+      {/* Section separator */}
+      <div className="border-t border-[#3e3e3e] mt-8">
+        <div className="container">
+          <div className="h-px bg-[#3e3e3e]"></div>
+        </div>
       </div>
     </section>
   );

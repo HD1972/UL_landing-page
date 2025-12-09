@@ -1,29 +1,29 @@
-import { LogoIcon } from "./Icons";
+import logoImage from "@/assets/UL_Logo.png";
 
 export const Footer = () => {
   return (
-    <footer id="footer">
-      <hr className="w-11/12 mx-auto" />
+    <footer id="footer" className="bg-[#1e1e1e] border-t border-[#3e3e3e]">
+      <hr className="w-11/12 mx-auto border-[#3e3e3e]" />
 
       <section className="container py-20 grid grid-cols-2 md:grid-cols-4 xl:grid-cols-6 gap-x-12 gap-y-8">
         <div className="col-span-full xl:col-span-2">
           <a
             rel="noreferrer noopener"
             href="/"
-            className="font-bold text-xl flex"
+            className="font-bold text-xl flex items-center font-mono text-[#d4d4d4]"
           >
-            <LogoIcon />
-            ShadcnUI/React
+            <img src={logoImage} alt="Uncover Learning Logo" className="mr-2 w-17 h-14" />
+            Uncover Learning
           </a>
         </div>
 
         <div className="flex flex-col gap-2">
-          <h3 className="font-bold text-lg">Follow US</h3>
+          <h3 className="font-bold text-lg font-mono text-[#d4d4d4]">Follow US</h3>
           <div>
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Github
             </a>
@@ -33,7 +33,7 @@ export const Footer = () => {
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Twitter
             </a>
@@ -43,7 +43,7 @@ export const Footer = () => {
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Dribbble
             </a>
@@ -51,12 +51,12 @@ export const Footer = () => {
         </div>
 
         <div className="flex flex-col gap-2">
-          <h3 className="font-bold text-lg">Platforms</h3>
+          <h3 className="font-bold text-lg font-mono text-[#d4d4d4]">Platforms</h3>
           <div>
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Web
             </a>
@@ -66,7 +66,7 @@ export const Footer = () => {
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Mobile
             </a>
@@ -76,7 +76,7 @@ export const Footer = () => {
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Desktop
             </a>
@@ -84,12 +84,12 @@ export const Footer = () => {
         </div>
 
         <div className="flex flex-col gap-2">
-          <h3 className="font-bold text-lg">About</h3>
+          <h3 className="font-bold text-lg font-mono text-[#d4d4d4]">About</h3>
           <div>
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Features
             </a>
@@ -99,7 +99,7 @@ export const Footer = () => {
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Pricing
             </a>
@@ -109,7 +109,7 @@ export const Footer = () => {
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               FAQ
             </a>
@@ -117,12 +117,12 @@ export const Footer = () => {
         </div>
 
         <div className="flex flex-col gap-2">
-          <h3 className="font-bold text-lg">Community</h3>
+          <h3 className="font-bold text-lg font-mono text-[#d4d4d4]">Community</h3>
           <div>
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Youtube
             </a>
@@ -132,7 +132,7 @@ export const Footer = () => {
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Discord
             </a>
@@ -142,7 +142,7 @@ export const Footer = () => {
             <a
               rel="noreferrer noopener"
               href="#"
-              className="opacity-60 hover:opacity-100"
+              className="text-[#858585] hover:text-[#d4d4d4] font-mono transition-colors"
             >
               Twitch
             </a>
@@ -151,15 +151,15 @@ export const Footer = () => {
       </section>
 
       <section className="container pb-14 text-center">
-        <h3>
-          &copy; 2024 Landing page made by{" "}
+        <h3 className="text-[#858585] font-mono">
+          &copy; 2025 {" "}
           <a
             rel="noreferrer noopener"
             target="_blank"
             href="https://www.linkedin.com/in/leopoldo-miranda/"
-            className="text-primary transition-all border-primary hover:border-b-2"
+            className="text-[#858585] hover:text-[#22c55e] transition-colors"
           >
-            Leo Miranda
+            Uncover Learning
           </a>
         </h3>
       </section>

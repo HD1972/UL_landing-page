@@ -119,7 +119,14 @@
   * {
     @apply border-border;
   }
+  html, body {
+    @apply bg-[#1e1e1e] text-[#d4d4d4];
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
   body {
-    @apply bg-background text-foreground;
+    width: 100%;
+    max-width: 100%;
   }
 }

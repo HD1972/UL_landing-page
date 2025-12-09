@@ -40,31 +40,39 @@ export const HowItWorks = () => {
       id="howItWorks"
       className="container text-center py-24 sm:py-32"
     >
-      <h2 className="text-3xl md:text-4xl font-bold ">
-        How It{" "}
-        <span className="bg-gradient-to-b from-primary/60 to-primary text-transparent bg-clip-text">
-          Works{" "}
-        </span>
-        Step-by-Step Guide
+      <h2 className="text-3xl md:text-4xl font-bold font-mono text-[#d4d4d4]">
+        <span className="text-[#569cd6]">function</span>{" "}
+        <span className="text-[#4ec9b0]">howItWorks</span>
+        <span className="text-[#d4d4d4]">()</span>{" "}
+        <span className="text-[#d4d4d4]">{`{`}</span>
       </h2>
-      <p className="md:w-3/4 mx-auto mt-4 mb-8 text-xl text-muted-foreground">
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veritatis
-        dolor pariatur sit!
+      <p className="md:w-3/4 mx-auto mt-4 mb-8 text-xl text-[#858585] font-mono">
+        <span className="text-[#6a9955]">//</span>{" "}
+        <span className="text-[#858585]">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veritatis dolor pariatur sit!</span>
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         {features.map(({ icon, title, description }: FeatureProps) => (
           <Card
             key={title}
-            className="bg-muted/50"
+            className="bg-[#252526] border-[#3e3e3e]"
           >
             <CardHeader>
-              <CardTitle className="grid gap-4 place-items-center">
+              <CardTitle className="grid gap-4 place-items-center text-[#d4d4d4] font-mono">
                 {icon}
-                {title}
+                <div>
+                  <span className="text-[#569cd6]">const</span>{" "}
+                  <span className="text-[#4ec9b0]">{title.toLowerCase().replace(/\s+/g, '')}</span>{" "}
+                  <span className="text-[#d4d4d4]">=</span>{" "}
+                  <span className="text-[#ce9178]">"{title}"</span>
+                  <span className="text-[#d4d4d4]">;</span>
+                </div>
               </CardTitle>
             </CardHeader>
-            <CardContent>{description}</CardContent>
+            <CardContent className="text-[#858585] font-mono">
+              <span className="text-[#6a9955]">//</span>{" "}
+              <span className="text-[#858585]">{description}</span>
+            </CardContent>
           </Card>
         ))}
       </div>

@@ -4,6 +4,18 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { buttonVariants } from "@/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Linkedin } from "lucide-react";
+import tajHeadshot from "@/assets/TO_headshot.jpg";
+import henryHeadshot from "@/assets/HD_Headshot.jpg";
 
 interface FAQProps {
   question: string;
@@ -13,8 +25,8 @@ interface FAQProps {
 
 const FAQList: FAQProps[] = [
   {
-    question: "Is this template free?",
-    answer: "Yes. It is a free ChadcnUI template.",
+    question: "Is it free to get started?",
+    answer: "Yes. for now its free to get started.",
     value: "item-1",
   },
   {
@@ -50,42 +62,159 @@ export const FAQ = () => {
       id="faq"
       className="container py-24 sm:py-32"
     >
-      <h2 className="text-3xl md:text-4xl font-bold mb-4">
-        Frequently Asked{" "}
-        <span className="bg-gradient-to-b from-primary/60 to-primary text-transparent bg-clip-text">
-          Questions
-        </span>
-      </h2>
+      <div className="font-mono text-left mb-8">
+        <h2 className="text-3xl md:text-4xl font-bold text-[#d4d4d4] mb-4">
+          <span className="text-[#569cd6]">const</span>{" "}
+          <span className="text-[#4ec9b0]">faq</span>{" "}
+          <span className="text-[#d4d4d4]">=</span>{" "}
+          <span className="text-[#ce9178]">"Frequently Asked Questions"</span>
+          <span className="text-[#d4d4d4]">;</span>
+        </h2>
+      </div>
 
-      <Accordion
-        type="single"
-        collapsible
-        className="w-full AccordionRoot"
-      >
+      <div>
+        <Accordion
+          type="single"
+          collapsible
+          className="w-full AccordionRoot"
+        >
         {FAQList.map(({ question, answer, value }: FAQProps) => (
           <AccordionItem
             key={value}
             value={value}
           >
-            <AccordionTrigger className="text-left">
+            <AccordionTrigger className="text-left font-mono text-[#858585] hover:text-[#858585]">
               {question}
             </AccordionTrigger>
 
-            <AccordionContent>{answer}</AccordionContent>
+            <AccordionContent className="font-mono text-[#858585]">
+              <span className="text-[#6a9955]">//</span>{" "}
+              <span className="text-[#858585]">{answer}</span>
+            </AccordionContent>
           </AccordionItem>
         ))}
+        
+        {/* Our Team Section */}
+        <AccordionItem value="team">
+          <AccordionTrigger className="text-left font-mono text-[#858585] hover:text-[#858585]">
+            Our Team
+          </AccordionTrigger>
+          <AccordionContent>
+            <div className="max-w-4xl mx-auto font-mono text-left space-y-8 pt-4">
+              <div className="text-xl text-[#858585] mb-6">
+                <span className="text-[#6a9955]">//</span>{" "}
+                <span className="text-[#858585]">Dedicated to teaching you how to build!</span>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 gap-y-10">
+                {/* Taj O'malley */}
+                <Card className="bg-[#252526] border-[#3e3e3e] relative mt-8 flex flex-col justify-center items-center">
+                  <CardHeader className="mt-8 flex justify-center items-center pb-2">
+                    <img
+                      src={tajHeadshot}
+                      alt="Taj O'malley Co-Founder"
+                      className="absolute -top-12 rounded-full w-24 h-24 aspect-square object-cover border-2 border-[#3e3e3e]"
+                    />
+                    <CardTitle className="text-center text-[#d4d4d4] font-mono">
+                      <span className="text-[#569cd6]">const</span>{" "}
+                      <span className="text-[#4ec9b0]">member</span>{" "}
+                      <span className="text-[#d4d4d4]">=</span>{" "}
+                      <span className="text-[#ce9178]">"Taj O'malley"</span>
+                      <span className="text-[#d4d4d4]">;</span>
+                    </CardTitle>
+                    <CardDescription className="text-[#4ec9b0] font-mono">
+                      <span className="text-[#569cd6]">const</span>{" "}
+                      <span className="text-[#4ec9b0]">role</span>{" "}
+                      <span className="text-[#d4d4d4]">=</span>{" "}
+                      <span className="text-[#ce9178]">"Co-Founder"</span>
+                      <span className="text-[#d4d4d4]">;</span>
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent className="text-center pb-2 text-[#858585] font-mono">
+                    <p>
+                      <span className="text-[#6a9955]">//</span>{" "}
+                      <span className="text-[#858585]">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</span>
+                    </p>
+                  </CardContent>
+                  <CardFooter>
+                    <a
+                      rel="noreferrer noopener"
+                      href="https://www.linkedin.com/in/leopoldo-miranda/"
+                      target="_blank"
+                      className={`${buttonVariants({
+                        variant: "ghost",
+                        size: "sm",
+                      })} text-[#858585] hover:text-[#d4d4d4] hover:bg-[#2d2d2d]`}
+                    >
+                      <span className="sr-only">Linkedin icon</span>
+                      <Linkedin size="20" />
+                    </a>
+                  </CardFooter>
+                </Card>
+                
+                {/* Henry Dicks */}
+                <Card className="bg-[#252526] border-[#3e3e3e] relative mt-8 flex flex-col justify-center items-center">
+                  <CardHeader className="mt-8 flex justify-center items-center pb-2">
+                    <img
+                      src={henryHeadshot}
+                      alt="Henry Dicks Co-Founder"
+                      className="absolute -top-12 rounded-full w-24 h-24 aspect-square object-cover border-2 border-[#3e3e3e]"
+                    />
+                    <CardTitle className="text-center text-[#d4d4d4] font-mono">
+                      <span className="text-[#569cd6]">const</span>{" "}
+                      <span className="text-[#4ec9b0]">member</span>{" "}
+                      <span className="text-[#d4d4d4]">=</span>{" "}
+                      <span className="text-[#ce9178]">"Henry Dicks"</span>
+                      <span className="text-[#d4d4d4]">;</span>
+                    </CardTitle>
+                    <CardDescription className="text-[#4ec9b0] font-mono">
+                      <span className="text-[#569cd6]">const</span>{" "}
+                      <span className="text-[#4ec9b0]">role</span>{" "}
+                      <span className="text-[#d4d4d4]">=</span>{" "}
+                      <span className="text-[#ce9178]">"Co-Founder"</span>
+                      <span className="text-[#d4d4d4]">;</span>
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent className="text-center pb-2 text-[#858585] font-mono">
+                    <p>
+                      <span className="text-[#6a9955]">//</span>{" "}
+                      <span className="text-[#858585]">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</span>
+                    </p>
+                  </CardContent>
+                  <CardFooter>
+                    <a
+                      rel="noreferrer noopener"
+                      href="https://www.linkedin.com/in/henry-dicks/"
+                      target="_blank"
+                      className={`${buttonVariants({
+                        variant: "ghost",
+                        size: "sm",
+                      })} text-[#858585] hover:text-[#d4d4d4] hover:bg-[#2d2d2d]`}
+                    >
+                      <span className="sr-only">Linkedin icon</span>
+                      <Linkedin size="20" />
+                    </a>
+                  </CardFooter>
+                </Card>
+              </div>
+            </div>
+          </AccordionContent>
+        </AccordionItem>
       </Accordion>
+      </div>
 
-      <h3 className="font-medium mt-4">
-        Still have questions?{" "}
-        <a
-          rel="noreferrer noopener"
-          href="#"
-          className="text-primary transition-all border-primary hover:border-b-2"
-        >
-          Contact us
-        </a>
-      </h3>
+      <div className="font-mono text-left mt-8">
+        <div className="text-[#d4d4d4]">
+          <span className="text-[#6a9955]">//</span>{" "}
+          <span className="text-[#858585]">Still have questions? </span>
+          <a
+            rel="noreferrer noopener"
+            href="#"
+            className="text-[#4ec9b0] transition-all border-[#4ec9b0] hover:border-b-2"
+          >
+            Contact us
+          </a>
+        </div>
+      </div>
     </section>
   );
 };

@@ -33,7 +33,7 @@ const pricingList: PricingProps[] = [
       "Lorem ipsum dolor sit, amet ipsum consectetur adipisicing elit.",
     buttonText: "Get Started",
     benefitList: [
-      "1 Team member",
+      "Up to 2 projects",
       "2 GB Storage",
       "Upto 4 pages",
       "Community support",
@@ -76,55 +76,80 @@ export const Pricing = () => {
   return (
     <section
       id="pricing"
-      className="container py-24 sm:py-32"
+      className="bg-[#1e1e1e] border-b border-[#3e3e3e] container py-24 sm:py-32"
     >
-      <h2 className="text-3xl md:text-4xl font-bold text-center">
-        Get
-        <span className="bg-gradient-to-b from-primary/60 to-primary text-transparent bg-clip-text">
-          {" "}
-          Unlimited{" "}
-        </span>
-        Access
+      <h2 className="text-3xl md:text-4xl font-bold text-center font-mono text-[#d4d4d4]">
+        <span className="text-[#569cd6]">const</span>{" "}
+        <span className="text-[#4ec9b0]">pricing</span>{" "}
+        <span className="text-[#d4d4d4]">=</span>{" "}
+        <span className="text-[#ce9178]">"Unlimited Access"</span>
+        <span className="text-[#d4d4d4]">;</span>
       </h2>
-      <h3 className="text-xl text-center text-muted-foreground pt-4 pb-8">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias
-        reiciendis.
+      <h3 className="text-xl text-center text-[#858585] pt-4 pb-8 font-mono">
+        <span className="text-[#6a9955]">//</span>{" "}
+        <span className="text-[#858585]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias reiciendis.</span>
       </h3>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         {pricingList.map((pricing: PricingProps) => (
           <Card
             key={pricing.title}
-            className={
+            className={`bg-[#252526] border-[#3e3e3e] ${
               pricing.popular === PopularPlanType.YES
-                ? "drop-shadow-xl shadow-black/10 dark:shadow-white/10"
+                ? "border-[#22c55e] border-2"
                 : ""
-            }
+            }`}
           >
             <CardHeader>
-              <CardTitle className="flex item-center justify-between">
-                {pricing.title}
+              <CardTitle className="flex item-center justify-between text-[#d4d4d4] font-mono">
+                <span>
+                  <span className="text-[#569cd6]">const</span>{" "}
+                  <span className="text-[#4ec9b0]">plan</span>{" "}
+                  <span className="text-[#d4d4d4]">=</span>{" "}
+                  <span className="text-[#ce9178]">"{pricing.title}"</span>
+                  <span className="text-[#d4d4d4]">;</span>
+                </span>
                 {pricing.popular === PopularPlanType.YES ? (
                   <Badge
                     variant="secondary"
-                    className="text-sm text-primary"
+                    className="text-sm bg-[#22c55e] text-white font-mono"
                   >
-                    Most popular
+                    <span className="text-[#ce9178]">"Most popular"</span>
                   </Badge>
                 ) : null}
               </CardTitle>
-              <div>
-                <span className="text-3xl font-bold">${pricing.price}</span>
-                <span className="text-muted-foreground"> /month</span>
+              <div className="font-mono">
+                <span className="text-[#569cd6]">const</span>{" "}
+                <span className="text-[#4ec9b0]">price</span>{" "}
+                <span className="text-[#d4d4d4]">=</span>{" "}
+                <span className="text-3xl font-bold text-[#b5cea8]">{pricing.price}</span>
+                <span className="text-[#858585]">;</span>
+                <span className="text-[#6a9955] ml-2">// per month</span>
               </div>
 
-              <CardDescription>{pricing.description}</CardDescription>
+              <CardDescription className="text-[#858585] font-mono">
+                <span className="text-[#6a9955]">//</span>{" "}
+                <span className="text-[#858585]">{pricing.description}</span>
+              </CardDescription>
             </CardHeader>
 
             <CardContent>
-              <Button className="w-full">{pricing.buttonText}</Button>
+              <div className="font-mono text-sm mb-2">
+                <span className="text-[#569cd6]">const</span>{" "}
+                <span className="text-[#4ec9b0]">handleClick</span>{" "}
+                <span className="text-[#d4d4d4]">=</span>{" "}
+                <span className="text-[#569cd6]">()</span>{" "}
+                <span className="text-[#d4d4d4]">=&gt;</span>{" "}
+                <span className="text-[#d4d4d4]">{`{`}</span>
+              </div>
+              <Button className="w-full bg-[#22c55e] hover:bg-[#16a34a] text-white font-mono ml-8">
+                <span className="text-[#ce9178]">"{pricing.buttonText}"</span>
+              </Button>
+              <div className="font-mono text-sm mt-2">
+                <span className="text-[#d4d4d4]">{`};`}</span>
+              </div>
             </CardContent>
 
-            <hr className="w-4/5 m-auto mb-4" />
+            <hr className="w-4/5 m-auto mb-4 border-[#3e3e3e]" />
 
             <CardFooter className="flex">
               <div className="space-y-4">
@@ -133,14 +158,23 @@ export const Pricing = () => {
                     key={benefit}
                     className="flex"
                   >
-                    <Check className="text-green-500" />{" "}
-                    <h3 className="ml-2">{benefit}</h3>
+                    <Check className="text-[#22c55e]" />{" "}
+                    <h3 className="ml-2 text-[#d4d4d4] font-mono">
+                      <span className="text-[#6a9955]">//</span>{" "}
+                      <span className="text-[#858585]">{benefit}</span>
+                    </h3>
                   </span>
                 ))}
               </div>
             </CardFooter>
           </Card>
         ))}
+      </div>
+      {/* Section separator */}
+      <div className="border-t border-[#3e3e3e] mt-8">
+        <div className="container">
+          <div className="h-px bg-[#3e3e3e]"></div>
+        </div>
       </div>
     </section>
   );
